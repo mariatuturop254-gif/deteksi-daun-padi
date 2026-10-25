@@ -1,4 +1,7 @@
 streamlit
+gdown
 tensorflow
-pillow
+opencv-python-headless
 numpy
+pandas
+pillow
