@@ -41,12 +41,12 @@ def load_model_and_labels():
  base_dir = os.path.dirname(os.path.abspath(__file__))
  model_path = os.path.join(base_dir, 
 "model_daun_padi_4kelas.h5")
- labels_path = os.path.join(base_dir, "labels.json")
+  labels_path = os.path.join(base_dir, "labels.json")
 
 model = tf.keras.models.load_model(model_path)
 with open(labels_path, "r", encoding="utf-8") as f:
-   labels = json.load(f)
-     return model, labels   
+    labels = json.load(f)
+return model, labels   
 def preprocess_image(image: Image.Image) -> np.ndarray:
     img = image.convert("RGB").resize(IMG_SIZE)
     arr = np.asarray(img, dtype=np.float32) / 255.0
