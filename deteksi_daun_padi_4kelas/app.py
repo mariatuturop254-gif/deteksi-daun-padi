@@ -43,9 +43,8 @@ def load_model_and_labels():
     labels_path = os.path.join(base_dir, "labels.json")
     model = tf.keras.models.load_model(model_path)
     with open(labels_path, "r", encoding="utf-8") as f:
-         labels = json.load(f)
-        
-     return model,labels
+    labels = json.load(f)
+    return model,labels
 
 def preprocess_image(image: Image.Image) -> np.ndarray:
     img = image.convert("RGB").resize(IMG_SIZE)
