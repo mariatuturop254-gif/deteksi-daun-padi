@@ -32,7 +32,7 @@ def load_trained_model():
 
 
 with st.spinner('Memuat model AI...'):
-  model = load_trained_model()
+   model = load_trained_model()
 
 # 3. Widget Upload File Gambar
 uploaded_file = st.file_uploader(
